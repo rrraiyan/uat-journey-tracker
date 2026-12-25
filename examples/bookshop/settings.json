@@ -1,0 +1,8 @@
+{
+ "product": "Bookshop",
+ "company": "Your Company",
+ "badge": "BS",
+ "release": "release-1",
+ "journeys": ["customer"],
+ "readme": [["What this is", "The test plan for Bookshop."]]
+}

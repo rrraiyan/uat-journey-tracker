@@ -1,0 +1,498 @@
+{
+ "build_from": "2026-11-02T09:05:00",
+ "builder": "Priya Vance (build team)",
+ "defaults": {
+  "Phase 1": [
+   "done",
+   "accepted"
+  ],
+  "Phase 2": [
+   "",
+   ""
+  ],
+  "X (Add-on)": [
+   "",
+   ""
+  ]
+ },
+ "features": {
+  "CHK-03": [
+   "done",
+   "changes",
+   "Clearing a match doesn't record who did it."
+  ],
+  "APR-05": [
+   "done",
+   ""
+  ],
+  "APR-07": [
+   "progress",
+   "",
+   "Agenda and votes work. Minutes are next."
+  ],
+  "APR-09": [
+   "ready",
+   "",
+   "Ready to test on the staging site."
+  ],
+  "APR-10": [
+   "ready",
+   ""
+  ],
+  "APR-11": [
+   "progress",
+   "",
+   "Offline reading is still being built."
+  ],
+  "APR-12": [
+   "ready",
+   ""
+  ],
+  "REP-02": [
+   "blocked",
+   "",
+   "Waiting for arrears data from the old system."
+  ],
+  "REP-03": [
+   "ready",
+   ""
+  ],
+  "PAY-01": [
+   "done",
+   "changes",
+   "The hold ignores an expired bureau report."
+  ],
+  "COL-01": [
+   "progress",
+   ""
+  ],
+  "ACC-04": [
+   "done",
+   ""
+  ],
+  "ACC-07": [
+   "ready",
+   ""
+  ],
+  "ACC-08": [
+   "done",
+   "accepted"
+  ],
+  "ACC-10": [
+   "done",
+   "accepted"
+  ],
+  "PRD-03": [
+   "progress",
+   ""
+  ],
+  "APP-07": [
+   "done",
+   "changes",
+   "Misses a match when the phone number is written with a country code."
+  ],
+  "APP-08": [
+   "ready",
+   ""
+  ],
+  "APP-11": [
+   "done",
+   ""
+  ],
+  "APP-13": [
+   "progress",
+   "",
+   "Works in one language so far."
+  ],
+  "DOC-04": [
+   "blocked",
+   "",
+   "Two of five banks haven't given us test access."
+  ],
+  "DOC-06": [
+   "",
+   "",
+   ""
+  ],
+  "DOC-07": [
+   "progress",
+   ""
+  ],
+  "CHK-06": [
+   "ready",
+   "",
+   "Altered documents and shared phone numbers. Shared accounts come next."
+  ],
+  "CRD-07": [
+   "done",
+   ""
+  ],
+  "CRD-10": [
+   "done",
+   "accepted"
+  ],
+  "AGR-05": [
+   "ready",
+   ""
+  ],
+  "AGR-06": [
+   "progress",
+   ""
+  ],
+  "AGR-07": [
+   "done",
+   "accepted"
+  ],
+  "PAY-02": [
+   "done",
+   ""
+  ],
+  "PAY-06": [
+   "done",
+   "changes",
+   "The receipt for wallet payments takes up to six minutes."
+  ],
+  "PAY-08": [
+   "ready",
+   ""
+  ],
+  "PAY-09": [
+   "done",
+   "accepted"
+  ],
+  "PAY-11": [
+   "progress",
+   "",
+   "Bank side done. Wallets are next."
+  ],
+  "PAY-13": [
+   "ready",
+   ""
+  ],
+  "COL-05": [
+   "done",
+   "accepted"
+  ],
+  "COL-07": [
+   "done",
+   ""
+  ],
+  "COL-08": [
+   "ready",
+   ""
+  ],
+  "COL-10": [
+   "",
+   "",
+   ""
+  ],
+  "COL-11": [
+   "progress",
+   "",
+   "The offline receipt is being tested with two printers."
+  ],
+  "COM-06": [
+   "done",
+   "accepted"
+  ],
+  "COM-07": [
+   "done",
+   ""
+  ],
+  "REP-04": [
+   "",
+   "",
+   ""
+  ],
+  "REP-05": [
+   "progress",
+   ""
+  ],
+  "REP-07": [
+   "progress",
+   ""
+  ],
+  "REP-08": [
+   "done",
+   ""
+  ],
+  "REP-09": [
+   "blocked",
+   "",
+   "Accounting hasn't confirmed the file layout."
+  ]
+ },
+ "journeys": {
+  "J-AP": {
+   "tester": "Ines Calloway",
+   "from": "2026-12-07T09:30:00",
+   "untested": [
+    "AP 7.01",
+    "AP 7.04",
+    "AP 8.03",
+    "AP 5.09"
+   ],
+   "marks": {
+    "AP 2.04": [
+     "fail",
+     "Tomas could accept a third queue. No message, and all three showed on his page."
+    ],
+    "AP 3.02": [
+     "partly",
+     "The case locks, but it was released after 30 minutes without the warning."
+    ],
+    "AP 4.05": [
+     "fail",
+     "Cleared a watchlist match as a test user. The case shows the date but no name."
+    ],
+    "AP 5.02": [
+     "partly",
+     "Repayment is worked out again after changing the term. Total at risk still shows the old figure."
+    ],
+    "AP 6.01": [
+     "fail",
+     "Loan Operations could pay out with the insurance condition still open. Tried twice, Chrome on Windows."
+    ],
+    "AP 7.02": [
+     "partly",
+     "One of five members stepped out and couldn't open the papers. The number needed for a valid vote still counted her."
+    ],
+    "AP 7.05": [
+     "notbuilt",
+     ""
+    ],
+    "AP 10.01": [
+     "partly",
+     "My alert came on time. The manager's came 40 minutes late."
+    ],
+    "AP P01": [
+     "partly",
+     "The cards read well on a small phone. The approve button shows before every section is opened."
+    ]
+   }
+  },
+  "J-BO": {
+   "tester": "Marit Sorley",
+   "from": "2026-12-01T09:20:00",
+   "untested": [
+    "BO 7.02",
+    "BO 8.08",
+    "BO 9.07",
+    "BO 9.08",
+    "BO 12."
+   ],
+   "marks": {
+    "BO 1.02": [
+     "pass",
+     "Compared five loans with the agreement. All matched to the cent."
+    ],
+    "BO 2.03": [
+     "partly",
+     "Worked on two phones. On an older one the video step froze, but a branch visit was offered."
+    ],
+    "BO 3.04": [
+     "pass",
+     "Started on a phone, finished on a laptop."
+    ],
+    "BO 3.08": [
+     "fail",
+     "Sent the same application from two devices within a minute. Two references came back."
+    ],
+    "BO 4.02": [
+     "partly",
+     "Blurred photos are refused. A photo with one corner missing was accepted."
+    ],
+    "BO 5.05": [
+     "partly",
+     "The new date is shown, but no name to write to."
+    ],
+    "BO 7.06": [
+     "fail",
+     "The payment came back from the test bank. The page still said \"sent\" two hours later."
+    ],
+    "BO 8.03": [
+     "partly",
+     "The wallet receipt took six minutes. The balance was right."
+    ],
+    "BO 9.05": [
+     "pass",
+     "Messages stopped at once. One named person on the page."
+    ]
+   }
+  },
+  "J-RO": {
+   "tester": "Dev Arkwright",
+   "from": "2026-12-03T09:15:00",
+   "untested": [
+    "RO 8.02",
+    "RO 9.07",
+    "RO 10.03",
+    "RO 7.04"
+   ],
+   "marks": {
+    "RO 3.02": [
+     "fail",
+     "Added a business that already existed. The phone number was typed with the country code in front and wasn't recognised."
+    ],
+    "RO 4.02": [
+     "partly",
+     "Photos can't be swapped. Faces in the background weren't blurred."
+    ],
+    "RO 5.05": [
+     "pass",
+     "Tried to confirm for the owner in three ways. Refused each time."
+    ],
+    "RO 6.04": [
+     "partly",
+     "The last message went out, but it doesn't say how to reopen the application."
+    ],
+    "RO 9.02": [
+     "pass",
+     "The officer could read the record but not change it."
+    ]
+   }
+  },
+  "J-CA": {
+   "tester": "Noemi Hartigan",
+   "from": "2026-12-02T09:40:00",
+   "untested": [
+    "CA 7.03",
+    "CA 8.04",
+    "CA 10.11"
+   ],
+   "marks": {
+    "CA 2.02": [
+     "partly",
+     "Found the earlier loan at another branch, but not the owner's second company."
+    ],
+    "CA 3.03": [
+     "pass",
+     "Without a consent on file the button stays off."
+    ],
+    "CA 4.01": [
+     "pass",
+     "Clicked through from the approver's page to the marked line."
+    ],
+    "CA 5.03": [
+     "fail",
+     "The case for losing one large customer uses the average customer, not the largest."
+    ],
+    "CA 6.03": [
+     "partly",
+     "Both runs are kept. The fourth correction didn't ask for a second analyst."
+    ],
+    "CA 10.02": [
+     "partly",
+     "Finds shared phones and addresses. Shared accounts aren't compared yet."
+    ]
+   }
+  },
+  "J-OP": {
+   "tester": "Kwame Lindhurst",
+   "from": "2026-12-08T09:10:00",
+   "untested": [
+    "OP 4.04",
+    "OP 7.05",
+    "OP 5.08",
+    "OP 3.11"
+   ],
+   "marks": {
+    "OP 1.02": [
+     "pass",
+     "Tried from two roles and two devices."
+    ],
+    "OP 2.03": [
+     "fail",
+     "A condition due before pay-out was still open, and the button worked. Same cause as the Approver's finding."
+    ],
+    "OP 3.05": [
+     "pass",
+     "Pulled the network cable during release. Sent once."
+    ],
+    "OP 3.06": [
+     "fail",
+     "The returned payment was held, but interest kept running."
+    ],
+    "OP 5.06": [
+     "partly",
+     "Bank and loans agree. Wallet payments aren't in the comparison yet."
+    ],
+    "OP 6.03": [
+     "partly",
+     "Moved with the right date. The late fee on the right loan had to be taken back by hand."
+    ],
+    "OP 2.04": [
+     "fail",
+     "A bureau report 34 days old went through on the day of the pay-out."
+    ],
+    "OP 3.02": [
+     "partly",
+     "The 24-hour wait works. An account that another borrower already uses wasn't stopped."
+    ],
+    "OP 4.02": [
+     "partly",
+     "Loans with a plan or a dispute were left out. One that was paused after noon was still in the file."
+    ]
+   }
+  },
+  "J-CO": {
+   "tester": "Sunniva Drake",
+   "from": "2026-12-10T09:30:00",
+   "untested": [
+    "CO 6.03",
+    "CO 6.06",
+    "CO 3.07",
+    "CO 5.06"
+   ],
+   "marks": {
+    "CO 3.02": [
+     "pass",
+     "The button went off at 19:00 and after the third call."
+    ],
+    "CO 3.03": [
+     "partly",
+     "The amounts are hidden, but the product name gives the loan away."
+    ],
+    "CO 4.02": [
+     "fail",
+     "A payment 20 cents short was counted as a broken promise."
+    ],
+    "CO 6.02": [
+     "partly",
+     "Messages, calls and fees stopped. The collection planned for the next day still went out."
+    ]
+   }
+  },
+  "J-PA": {
+   "tester": "Oskar Remy",
+   "from": "2026-12-14T09:25:00",
+   "untested": [
+    "PA 3.04",
+    "PA 4.06",
+    "PA 6.03"
+   ],
+   "marks": {
+    "PA 1.02": [
+     "pass",
+     "Refused in every way I could think of, and logged."
+    ],
+    "PA 2.03": [
+     "partly",
+     "Sessions closed within a minute. A tablet that was offline stayed open until it connected."
+    ],
+    "PA 3.05": [
+     "pass",
+     ""
+    ],
+    "PA 5.06": [
+     "partly",
+     "The old version came back in one step. The blocked cases had to be found by hand."
+    ],
+    "PA 9.04": [
+     "fail",
+     "After the restart, 14 reminders were sent twice."
+    ]
+   }
+  }
+ }
+}

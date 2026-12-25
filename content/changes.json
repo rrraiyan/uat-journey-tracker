@@ -1,0 +1,39 @@
+{
+ "rewordings": [
+  {
+   "ref": "AP 9.03",
+   "field": "want",
+   "to": "I want to approve or refuse writing off a debt that can't be recovered.",
+   "date": "18 Nov 2026",
+   "why": "The workbook covered only approving, and testers had no step for a refusal."
+  },
+  {
+   "ref": "CO 3.02",
+   "field": "want",
+   "to": "I want to call at a time and as often as the rules allow, without having to remember them.",
+   "date": "25 Nov 2026",
+   "why": "Agents in the pilot read the first wording as a warning, not as help."
+  },
+  {
+   "ref": "BO 9.03",
+   "field": "want",
+   "to": "I want to choose a date to pay and be left alone until then.",
+   "date": "25 Nov 2026",
+   "why": "Borrowers in the pilot disliked the word 'promise'. Agents still use it."
+  }
+ ],
+ "merges": [
+  {
+   "remove": "AP 6.05",
+   "into": "AP 6.04",
+   "date": "18 Nov 2026",
+   "why": "Both describe checking the proof of a condition, with the same priority and phase."
+  },
+  {
+   "remove": "OP 6.07",
+   "into": "OP 6.06",
+   "date": "25 Nov 2026",
+   "why": "Attaching the proof is part of making the refund, not a separate job."
+  }
+ ]
+}

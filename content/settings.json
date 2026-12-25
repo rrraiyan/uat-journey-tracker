@@ -1,0 +1,25 @@
+{
+ "product": "TB-Lend",
+ "company": "Tallowbridge",
+ "badge": "TB",
+ "release": "release-1",
+ "journeys": [
+  "borrower",
+  "relationship",
+  "analyst",
+  "approver",
+  "operations",
+  "collections",
+  "admin"
+ ],
+ "readme": [
+  [
+   "What this is",
+   "The test plan for TB-Lend, a loan platform for small businesses. Tallowbridge Finance, its people and its borrowers are fictional."
+  ],
+  [
+   "Sources",
+   "Original = the requirements workbook. Additional = feedback from the pilot branch."
+  ]
+ ]
+}

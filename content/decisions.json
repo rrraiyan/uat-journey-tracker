@@ -1,0 +1,108 @@
+[
+ {
+  "text": "Should the second approver see the first approver's view before or after recording their own?",
+  "features": [
+   "APR-08"
+  ],
+  "status": "Decided",
+  "answer": "After. In the pilot, second approvers who saw the first view agreed with it almost every time.",
+  "origin": "Additional"
+ },
+ {
+  "text": "May approvers decide loans on their own phone, or only on one the company provides?",
+  "details": "Own phones cost less, but a lost one can't be wiped, only blocked.",
+  "features": [
+   "APR-11",
+   "ACC-02"
+  ],
+  "status": "Open",
+  "origin": "Additional"
+ },
+ {
+  "text": "How long may an approver take back a decision without a second approver: 15 minutes, or until the offer is sent?",
+  "features": [
+   "APR-09"
+  ],
+  "status": "Decided",
+  "answer": "15 minutes, and only while nothing has reached the borrower."
+ },
+ {
+  "text": "May case data leave our own servers to produce the automatic summary?",
+  "details": "If not, the summary waits until it can run in-house.",
+  "features": [
+   "CRD-05"
+  ],
+  "status": "Open"
+ },
+ {
+  "text": "Which languages do we open with?",
+  "details": "Every letter and agreement has to be ready in each language before a product can open in it.",
+  "features": [
+   "COM-04",
+   "COM-05"
+  ],
+  "status": "Decided",
+  "answer": "Two for the first four branches. A third when it is the first language of one borrower in ten."
+ },
+ {
+  "text": "May a borrower move a promised payment date once without speaking to anyone?",
+  "features": [
+   "COL-05"
+  ],
+  "status": "Decided",
+  "answer": "Yes, once per instalment and by no more than seven days."
+ },
+ {
+  "text": "How long do we keep the documents of an application that was withdrawn?",
+  "details": "Shorter protects the applicant. Longer helps to recognise repeated fraud.",
+  "features": [
+   "DOC-06",
+   "APP-09"
+  ],
+  "status": "Open"
+ },
+ {
+  "text": "Is one automatic retry of a failed collection enough?",
+  "details": "A second retry would collect more, but the borrower's bank may charge a fee each time.",
+  "features": [
+   "PAY-05"
+  ],
+  "status": "Decided",
+  "answer": "One retry, on a day the borrower chose."
+ },
+ {
+  "text": "Do daily cash records count as full proof of income, or only up to a certain loan amount?",
+  "features": [
+   "DOC-07"
+  ],
+  "status": "Open",
+  "origin": "Additional"
+ },
+ {
+  "text": "Who may see that a borrower is in hardship?",
+  "details": "The relationship officer wants to avoid a clumsy visit. The borrower may not want more people to know.",
+  "features": [
+   "COL-07",
+   "ACC-03"
+  ],
+  "status": "Open"
+ },
+ {
+  "text": "Do small payment differences at the end of a loan get written off by the system?",
+  "features": [
+   "PAY-09",
+   "PAY-13"
+  ],
+  "status": "Decided",
+  "answer": "Yes, up to 5.00, and each one is listed."
+ },
+ {
+  "text": "Should partners be told that an application was declined, or only that the purchase won't be paid by us?",
+  "features": [
+   "PRD-06",
+   "REP-10"
+  ],
+  "status": "Decided",
+  "answer": "Only that the purchase won't be paid by us. The reason stays between us and the borrower."
+ }
+]
